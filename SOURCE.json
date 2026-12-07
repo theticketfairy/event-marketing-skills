@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/theticketfairy/agent-skills",
-  "source_commit": "186567788b4881e5c37fadc69132756dd3c02bda",
+  "source_commit": "77daf078a59f5f24f417f5ec958f45504051da9c",
   "uncommitted_source": false,
   "skills": [
     {
@@ -27,6 +27,11 @@
       "name": "run-event-social-media",
       "source_path": "skills/run-event-social-media/SKILL.md",
       "sha256": "b7c7b47228ed3685d07bc0ffae691ca51447cb71437cc7926c5ef9ee4478f5db"
+    },
+    {
+      "name": "run-fan-memberships",
+      "source_path": "skills/run-fan-memberships/SKILL.md",
+      "sha256": "82e8979266548420a222f32344c88f868256c5d5b47491e512c28e49f3b771f4"
     }
   ]
 }
