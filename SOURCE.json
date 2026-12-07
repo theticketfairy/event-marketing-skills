@@ -1,37 +1,37 @@
 {
   "source_repository": "https://github.com/theticketfairy/agent-skills",
-  "source_commit": "dcd60c8fa66799d3ac30195f23b3f2c8acda23be",
+  "source_commit": "b55dbef07dafa3a90c6a639ed0f9040f4e251d9f",
   "uncommitted_source": false,
   "skills": [
     {
       "name": "email-and-market-to-buyers",
       "source_path": "skills/email-and-market-to-buyers/SKILL.md",
-      "sha256": "59748bd34726089b82fa5c3bdab904cf04f811112174e40dc7bfc104e406a189"
+      "sha256": "6c06186cbf4cc7c043aa947929b91aa2a838a0297c089aed6ebc0724f1a84274"
     },
     {
       "name": "run-promotions-and-discounts",
       "source_path": "skills/run-promotions-and-discounts/SKILL.md",
-      "sha256": "d4d9526352b23276128445219151e26113a2f413de85000376ff08c92e5f8d32"
+      "sha256": "9c4e6fda2bdf4baca438bc63a6d4b6d1b564594130d7df64a388aaafce55ad54"
     },
     {
       "name": "grow-sales-with-referrals",
       "source_path": "skills/grow-sales-with-referrals/SKILL.md",
-      "sha256": "9811341c76e03309c223bb919669b45df4d577c99161f91a946467e5bd5829f1"
+      "sha256": "9d3b4cf0e445a1c5b282796ffa078283cc974c347b98caec2163b20df69a1789"
     },
     {
       "name": "track-advertising-campaigns",
       "source_path": "skills/track-advertising-campaigns/SKILL.md",
-      "sha256": "2958377f83fc98e350a81746dbb619247f062b1a46cbb320a0c5809af65a4de4"
+      "sha256": "706d4580009cccc23cd0aaa80399944d5fa128e72bf344015d6a1b0b8b9e9d18"
     },
     {
       "name": "run-event-social-media",
       "source_path": "skills/run-event-social-media/SKILL.md",
-      "sha256": "b7c7b47228ed3685d07bc0ffae691ca51447cb71437cc7926c5ef9ee4478f5db"
+      "sha256": "3f0024d88a030d248eb1d7cabd7fd9e37e525b24031457a4a64ee583573cad94"
     },
     {
       "name": "run-fan-memberships",
       "source_path": "skills/run-fan-memberships/SKILL.md",
-      "sha256": "954271e57ee1cc4b3a1050523891d552b22804eaf80c5ceaedf71ecd8c75e9aa"
+      "sha256": "7c769862339f00fcd390e98eb499e3caee1dcde9c5c859b23e2a9f720af5cd65"
     }
   ]
 }
