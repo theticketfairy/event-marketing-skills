@@ -1,6 +1,6 @@
 # Ticket Fairy event marketing skills
 
-Promote events with buyer messaging, discounts, referrals, advertising measurement and social media.
+Promote events and memberships with buyer messaging, discounts, referrals, advertising measurement and social media.
 
 Official [Ticket Fairy](https://www.ticketfairy.com) agent skills, selected from the
 [canonical collection](https://github.com/theticketfairy/agent-skills). Install this collection or the individual skills you
@@ -36,6 +36,7 @@ current project by default. Choose the supported agent in the CLI. See the [Skil
 | [`grow-sales-with-referrals`](skills/grow-sales-with-referrals/SKILL.md) | Set up Ticket Fairy referral rewards and see who brought in each sale. Use when an organiser wants buyers to bring their friends. |
 | [`track-advertising-campaigns`](skills/track-advertising-campaigns/SKILL.md) | Connect advertising pixels and conversion tracking to Ticket Fairy and see which campaigns sold tickets. Use when an organiser runs paid ads for an event. |
 | [`run-event-social-media`](skills/run-event-social-media/SKILL.md) | Connect Instagram and TikTok to Ticket Fairy, draft and schedule posts, answer comments and messages, and run follower presales. Use when an organiser promotes events on social media. |
+| [`run-fan-memberships`](skills/run-fan-memberships/SKILL.md) | Sell Ticket Fairy memberships: monthly and yearly tiers, perks, member entry with a membership card, offers, free trials, gifts, member referrals and member care. Use when an organiser wants recurring income from their fans. |
 
 ## Authority and recovery
 
